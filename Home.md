@@ -1,4 +1,4 @@
-Welcome to the demo wiki!
+Welcome to the automated seed sowing machine!
 ### INTRODUCTION ### 
 From past generation agriculture has played an important in human life.The current generation most of the countries do not have sufficient skilled
 man power especially in agricultural sector and it affects the growth of developing country,The main requirement of Automation is to reduce man power in   our  country.the industry generally involves electrical component and mechanical components.So its time to automate the agriculture sectors which reduces 
